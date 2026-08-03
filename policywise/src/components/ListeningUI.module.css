@@ -1,0 +1,55 @@
+/* Inside ListeningUI.module.css */
+
+/* This is the master container for the bars */
+.soundWave {
+  /* This ensures the bars scale from their center point */
+  transform-origin: center;
+}
+
+/* This is the main animation that makes a bar grow and shrink vertically */
+@keyframes animate-bar {
+  0% { transform: scaleY(0.1); }
+  50% { transform: scaleY(1); }
+  100% { transform: scaleY(0.1); }
+}
+
+/* Base styles for all bars */
+.soundWave path {
+  transform-origin: center; /* Scale from the middle */
+  animation-name: animate-bar;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+/* 
+  Now we apply different durations and delays to each bar 
+  to make the animation look random and natural.
+*/
+.bar1 {
+  animation-duration: 1.2s;
+  animation-delay: 0.1s;
+}
+.bar2 {
+  animation-duration: 1.0s;
+  animation-delay: 0.3s;
+}
+.bar3 {
+  animation-duration: 1.5s;
+  animation-delay: 0.5s;
+}
+.bar4 {
+  animation-duration: 1.1s;
+  animation-delay: 0.2s;
+}
+.bar5 {
+  animation-duration: 1.6s;
+  animation-delay: 0.4s;
+}
+.bar6 {
+  animation-duration: 1.0s;
+  animation-delay: 0.1s;
+}
+.bar7 {
+  animation-duration: 1.3s;
+  animation-delay: 0.3s;
+}
