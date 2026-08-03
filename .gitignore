@@ -1,0 +1,16 @@
+# Frontend
+node_modules
+.next
+
+# Backend
+.venv
+__pycache__
+*.pyc
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
